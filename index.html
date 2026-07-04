@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Level 2 — Task 1: Responsive Cards & Grid</title>
+
+  <!-- Bootstrap 5 CSS (Grid System) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-blob bg-blob--1"></div>
+    <div class="bg-blob bg-blob--2"></div>
+    <div class="bg-blob bg-blob--3"></div>
+  </div>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <!-- Main Content -->
+  <div class="content-wrap">
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="container">
+        <div class="hero__badge">
+          <span class="pulse-dot"></span>
+          Level 2 — Task 1
+        </div>
+        <h1 class="hero__title">
+          Responsive <span>Card Grid</span><br />with Bootstrap
+        </h1>
+        <p class="hero__subtitle">
+          A responsive grid of image cards built with Bootstrap 5's column system
+          and Bulma-inspired card anatomy — image, content, and footer layers.
+        </p>
+      </div>
+    </header>
+
+    <!-- Filter Bar -->
+    <section class="container" aria-label="Filter projects">
+      <div class="filter-bar" role="tablist">
+        <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Projects</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="design">Design</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="3d">3D</button>
+      </div>
+    </section>
+
+    <!-- Card Grid — Bootstrap Responsive Grid -->
+    <main class="container pb-5" aria-label="Project cards">
+      <div class="row g-4" id="cardGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </main>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar" aria-label="Statistics">
+      <div class="container">
+        <div class="stats-bar__grid">
+          <div class="stat-item">
+            <div class="stat-item__number" data-count="147">0</div>
+            <div class="stat-item__label">Projects Shipped</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__number" data-count="12">0</div>
+            <div class="stat-item__label">Team Members</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__number" data-count="98">0</div>
+            <div class="stat-item__label">Client Satisfaction %</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__number" data-count="5">0</div>
+            <div class="stat-item__label">Years Active</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        Built with Bootstrap 5 Grid &bull; Bulma-inspired Card Pattern &bull; Level 2 Task 1
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scroll-to-top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i data-lucide="chevron-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
